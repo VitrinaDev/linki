@@ -9,6 +9,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "typecheck": "bash scripts/typecheck-tsrs.sh",
+    "typecheck:tsc": "tsc --noEmit",
     "test": "tsx --test test/*.test.ts",
     "mirror:ee": "node scripts/mirror-ee.js"
   },
@@ -53,6 +55,7 @@
     "eslint-config-next": "16.3.4",
     "tailwindcss": "^4",
     "tsx": "^4.23.13",
+    "tsrs": "7.1.0",
     "typescript": "^5"
   }
 }
